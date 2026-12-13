@@ -1,0 +1,11 @@
+# The Current Market Need these Skiils to be a AI Automation Engineer
+- Language : Python , Java , JavaScript, TypeScript
+- UI Automation : Selenium , Playwright, Appium, Cypress
+- API Automation : Postman, Rest Assured, soapUI
+- Testing Type : Integration Testing , Regression Testing , Database Testing , Performance Testing, Security Testing, Smoke Testing
+- AI : MCP, Agentic , AI Evals, LLM, RAG, Promotfoo, DeepEval, RAGAS
+- Devops : Docker, Kubernetes, Jenkins
+- Github : Github Actions, Gitlab, Github Copilot, Git
+- Database : MySQL, PostgreSQL, MongoDB
+- Build & Dependency Tool : Maven 
+- Testing Framework : TestNG/JUNIT, pyTest, Cucumber
